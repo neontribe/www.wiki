@@ -1,4 +1,4 @@
-We might need a new one!
+We might need a new one! Check the Milestones for latest thinking.
 
 DEPRECATED...
 We'd ideally like to get a sprint in before Christmas.
