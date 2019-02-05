@@ -1,3 +1,6 @@
+We might need a new one!
+
+DEPRECATED...
 We'd ideally like to get a sprint in before Christmas.
 
 * Paper prototype delivered (Friday 23 Nov)
